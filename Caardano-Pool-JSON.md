@@ -1,6 +1,7 @@
 {
   "name": "Simply_Cardano",
-  "description": "The pool for supporters of simplycardano.com",
   "ticker": "SMPLY",
-  "homepage": "https://simplycardano.com"
-  }
+  "description": "The pool for supporters of simplycardano.com",
+  "homepage": "https://simplycardano.com",
+  "nonce": "1615518363"
+}
